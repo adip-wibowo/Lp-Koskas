@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KosKas Offline — Aplikasi Buku Kas & Tagihan Kos-Kosan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-teal-700 text-white flex items-center justify-center font-extrabold text-lg shadow-sm">K</div>
+        <span class="font-extrabold text-slate-900 text-lg tracking-tight">KosKas <span class="text-teal-700">Offline</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#fitur" class="hover:text-teal-700 transition">Fitur</a>
+        <a href="#keunggulan" class="hover:text-teal-700 transition">Keunggulan</a>
+        <a href="#harga" class="hover:text-teal-700 transition">Harga</a>
+        <a href="#faq" class="hover:text-teal-700 transition">FAQ</a>
+      </nav>
+      <a href="#harga" class="px-4 py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold shadow-sm transition">
+        Beli Sekarang
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-white via-teal-50/40 to-slate-50 pt-14 pb-20 sm:pt-20 sm:pb-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
+      <div class="space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-100 text-teal-800 text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          100% Offline • Data Aman di HP Sendiri
+        </div>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight tracking-tight">
+          Kelola Buku Kas & Tagihan Kos-Kosan <span class="text-teal-700">Tanpa Ribet</span>
+        </h1>
+        <p class="text-base sm:text-lg text-slate-600 max-w-xl mx-auto lg:mx-0">
+          Catat data kamar, penghuni, jatuh tempo, denda keterlambatan harian otomatis, cetak struk thermal 58mm, hingga kirim kuitansi & pengingat lewat WhatsApp dalam satu aplikasi ringan.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
+          <a href="#trial" class="px-6 py-3.5 rounded-2xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-sm sm:text-base shadow-lg shadow-teal-700/20 transition">
+            🎁 Coba Gratis 7 Hari
+          </a>
+          <a href="#harga" class="px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-100 border border-slate-300 text-slate-800 font-bold text-sm sm:text-base transition">
+            Beli Akses — Rp 99.000
+          </a>
+        </div>
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs text-slate-500 pt-1">
+          <span>✅ Gratis coba 7 hari tanpa kartu kredit</span>
+          <span>✅ Bisa dipakai tanpa internet</span>
+          <span>✅ Siap diinstal di Android & Desktop</span>
+        </div>
+      </div>
+
+      <!-- Mockup Card Preview -->
+      <div class="relative mx-auto w-full max-w-md">
+        <div class="absolute -inset-4 bg-gradient-to-tr from-teal-200/50 to-emerald-100/50 rounded-3xl blur-2xl -z-10"></div>
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-2xl p-5 space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-lg bg-teal-700 text-white flex items-center justify-center font-bold text-sm">K</div>
+              <div>
+                <p class="font-bold text-sm text-slate-900">Dashboard KosKas</p>
+                <p class="text-[11px] text-emerald-600 font-medium">● Database Lokal Aktif</p>
+              </div>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-rose-100 text-rose-700 text-[11px] font-bold">2 Jatuh Tempo</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-100">
+              <p class="text-[11px] text-slate-500">Kamar Terisi</p>
+              <p class="text-xl font-extrabold text-slate-900 mt-0.5">14 <span class="text-xs font-normal text-slate-400">/ 16</span></p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-100">
+              <p class="text-[11px] text-emerald-700">Pemasukan Bulan Ini</p>
+              <p class="text-lg font-extrabold text-emerald-800 mt-0.5">Rp 11.200.000</p>
+            </div>
+          </div>
+
+          <div class="space-y-2.5">
+            <div class="p-3 rounded-2xl border border-rose-200 bg-rose-50/60 flex items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold text-slate-900">Budi Santoso • Kmr 102</p>
+                <p class="text-[11px] text-rose-700">Telat 3 hari • Denda Rp 30.000</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-[11px] font-semibold">WA</span>
+            </div>
+            <div class="p-3 rounded-2xl border border-slate-200 bg-white flex items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold text-slate-900">Siti Rahma • Kmr 105</p>
+                <p class="text-[11px] text-emerald-700">Lunas • 25 Des 2026</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-semibold">🖨️ 58mm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fitur Utama -->
+  <section id="fitur" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto space-y-2 mb-12">
+      <p class="text-xs font-bold text-teal-700 uppercase tracking-wider">Fitur Lengkap</p>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Semua yang Anda Butuhkan untuk Mengelola Kos</h2>
+      <p class="text-sm sm:text-base text-slate-600">Dirancang khusus agar mudah digunakan oleh pemilik maupun penjaga kos langsung dari HP.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-2.5">
+        <div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center text-xl">🏠</div>
+        <h3 class="font-bold text-slate-900">Manajemen Kamar & Penghuni</h3>
+        <p class="text-sm text-slate-600">Pantau kamar terisi/kosong, nomor WhatsApp penghuni, tanggal masuk, deposit, dan tanggal jatuh tempo bulanan.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-2.5">
+        <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl">🔔</div>
+        <h3 class="font-bold text-slate-900">Notifikasi Jatuh Tempo</h3>
+        <p class="text-sm text-slate-600">Peringatan otomatis untuk penghuni yang mendekati H-3 maupun yang sudah lewat tanggal jatuh tempo.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-2.5">
+        <div class="w-11 h-11 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center text-xl">⏱️</div>
+        <h3 class="font-bold text-slate-900">Denda Keterlambatan Harian</h3>
+        <p class="text-sm text-slate-600">Nominal denda per hari bisa diatur bebas. Sistem menghitung otomatis total denda sesuai jumlah hari keterlambatan.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-2.5">
+        <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-xl">💬</div>
+        <h3 class="font-bold text-slate-900">Pengingat & Kuitansi WhatsApp</h3>
+        <p class="text-sm text-slate-600">Kirim pesan tagihan atau bukti pembayaran lunas ke WhatsApp penghuni cukup dengan satu klik. Template bisa diedit.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-2.5">
+        <div class="w-11 h-11 rounded-xl bg-slate-100 text-slate-800 flex items-center justify-center text-xl">🖨️</div>
+        <h3 class="font-bold text-slate-900">Cetak Struk Thermal 58mm</h3>
+        <p class="text-sm text-slate-600">Cetak kuitansi pembayaran rapi langsung ke printer thermal 58mm Bluetooth/USB maupun simpan sebagai PDF.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-2.5">
+        <div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center text-xl">📒</div>
+        <h3 class="font-bold text-slate-900">Buku Kas & Backup JSON</h3>
+        <p class="text-sm text-slate-600">Catat pemasukan & pengeluaran operasional kos, lihat laporan bulanan, serta backup/restore data kapan saja.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keunggulan -->
+  <section id="keunggulan" class="bg-slate-900 text-white py-16 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div class="space-y-4">
+        <p class="text-xs font-bold text-teal-400 uppercase tracking-wider">Kenapa KosKas Offline?</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold leading-snug">Data Keuangan Kos Anda 100% Milik Anda Sendiri</h2>
+        <p class="text-slate-300 text-sm sm:text-base">
+          Tidak perlu khawatir server down, data bocor ke pihak ketiga, atau biaya langganan cloud yang mahal. Seluruh data tersimpan langsung di perangkat Anda menggunakan <strong>IndexedDB</strong>.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-4">
+          <p class="font-bold text-teal-400 text-sm">⚡ Super Cepat</p>
+          <p class="text-xs text-slate-300 mt-1">Buka aplikasi & catat pembayaran instan tanpa loading internet.</p>
+        </div>
+        <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-4">
+          <p class="font-bold text-teal-400 text-sm">📱 Ramah HP & Desktop</p>
+          <p class="text-xs text-slate-300 mt-1">Tampilan responsif modern, nyaman di layar HP maupun laptop.</p>
+        </div>
+        <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-4">
+          <p class="font-bold text-teal-400 text-sm">💾 Backup Mudah</p>
+          <p class="text-xs text-slate-300 mt-1">Export & Restore seluruh database ke file JSON sekali klik.</p>
+        </div>
+        <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-4">
+          <p class="font-bold text-teal-400 text-sm">🔒 Terikat Perangkat</p>
+          <p class="text-xs text-slate-300 mt-1">Sistem aktivasi aman terikat dengan ID Perangkat Anda.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Masa Trial 7 Hari -->
+  <section id="trial" class="py-16 sm:py-20 max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="bg-gradient-to-br from-teal-50 via-white to-emerald-50 rounded-3xl border border-teal-200 shadow-lg p-6 sm:p-10 text-center space-y-5">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold uppercase tracking-wide">
+        🎁 Masa Percobaan Gratis
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+        Coba Semua Fitur KosKas Offline Selama <span class="text-teal-700">7 Hari</span>
+      </h2>
+      <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
+        Rasakan langsung kemudahan mengelola kamar, tagihan bulanan, denda harian otomatis, pengingat WhatsApp, dan cetak struk thermal 58mm sebelum Anda memutuskan untuk membeli.
+      </p>
+
+      <!-- Status Trial Dinamis -->
+      <div id="trial-status-box" class="hidden max-w-md mx-auto rounded-2xl border p-4 text-sm font-medium"></div>
+
+      <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
+        <button id="btn-start-trial" type="button" onclick="startTrial()"
+          class="px-7 py-3.5 rounded-2xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-sm sm:text-base shadow-lg shadow-teal-700/20 transition">
+          Mulai Trial Gratis 7 Hari
+        </button>
+        <a id="btn-open-app" href="https://adip-wibowo.github.io/kos-kosan/" target="_blank" rel="noopener"
+          class="hidden px-7 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm sm:text-base shadow-lg shadow-emerald-600/20 transition">
+          Buka Aplikasi Sekarang →
+        </a>
+        <a href="https://wa.me/6282225526881?text=Halo%20Admin%2C%20saya%20ingin%20minta%20kode%20trial%207%20hari%20untuk%20aplikasi%20KosKas%20Offline."
+          target="_blank" rel="noopener"
+          class="px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-100 border border-slate-300 text-slate-800 font-bold text-sm sm:text-base transition">
+          Minta Kode Trial via WA
+        </a>
+      </div>
+      <p class="text-xs text-slate-500">
+        Setelah masa trial 7 hari berakhir, Anda dapat melanjutkan dengan aktivasi penuh <strong>Rp 99.000</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Harga / CTA -->
+  <section id="harga" class="py-16 sm:py-20 max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="bg-white rounded-3xl border border-teal-200 shadow-xl overflow-hidden">
+      <div class="bg-teal-700 text-white p-6 sm:p-8 text-center space-y-2">
+        <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-semibold">Penawaran Terbaik</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold">Aktivasi KosKas Offline</h2>
+        <p class="text-teal-100 text-sm">Langsung pakai tanpa ribet, cukup transfer & konfirmasi WhatsApp.</p>
+      </div>
+      <div class="p-6 sm:p-8 grid md:grid-cols-2 gap-8 items-center">
+        <div class="space-y-4">
+          <div>
+            <p class="text-xs text-slate-500 font-semibold uppercase">Biaya Aktivasi</p>
+            <p class="text-4xl font-extrabold text-slate-900 mt-1">Rp 99.000</p>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-700">
+            <li>✅ Akses penuh semua menu & fitur</li>
+            <li>✅ Generate tagihan bulanan otomatis</li>
+            <li>✅ Denda keterlambatan harian otomatis</li>
+            <li>✅ Pengingat & kuitansi WhatsApp</li>
+            <li>✅ Cetak struk thermal 58mm</li>
+            <li>✅ Backup & restore database JSON</li>
+          </ul>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4">
+          <p class="font-bold text-slate-900 text-sm">Cara Pemesanan & Aktivasi:</p>
+          <ol class="text-xs text-slate-600 space-y-2 list-decimal list-inside">
+            <li>Transfer sebesar <strong>Rp 99.000</strong> ke rekening di bawah:</li>
+          </ol>
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 text-xs font-mono space-y-1">
+            <div class="flex justify-between"><span>Bank</span><strong>BNI</strong></div>
+            <div class="flex justify-between"><span>No. Rek</span><strong id="rek-number">0605483220</strong></div>
+            <div class="flex justify-between"><span>Atas Nama</span><strong>Adip Dwiwibowo</strong></div>
+          </div>
+          <button type="button" onclick="copyRek()" class="w-full py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold transition">
+            Salin No. Rekening BNI
+          </button>
+          <p id="copy-rek-msg" class="hidden text-center text-xs text-emerald-700 font-semibold">Nomor rekening berhasil disalin!</p>
+          <a href="https://wa.me/6282225526881?text=Halo%20Admin%2C%20saya%20sudah%20transfer%20Rp%2099.000%20ke%20Rek%20BNI%200605483220%20a.n%20Adip%20Dwiwibowo%20untuk%20aktivasi%20KosKas%20Offline."
+            target="_blank" rel="noopener"
+            class="block w-full text-center py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+            Konfirmasi via WA (082225526881)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="pb-20 max-w-3xl mx-auto px-4 sm:px-6 space-y-4">
+    <h2 class="text-2xl font-extrabold text-slate-900 text-center mb-6">Pertanyaan Umum (FAQ)</h2>
+    <details class="bg-white rounded-2xl border border-slate-200 p-4 group">
+      <summary class="font-semibold text-sm text-slate-900 cursor-pointer list-none flex justify-between items-center">
+        Apakah aplikasi ini harus selalu tersambung internet?
+        <span class="text-teal-700 font-bold group-open:rotate-45 transition">+</span>
+      </summary>
+      <p class="text-xs sm:text-sm text-slate-600 mt-2.5">Tidak. Semua data disimpan secara lokal di perangkat Anda menggunakan IndexedDB. Internet hanya dibutuhkan saat Anda mengirim pesan WhatsApp.</p>
+    </details>
+    <details class="bg-white rounded-2xl border border-slate-200 p-4 group">
+      <summary class="font-semibold text-sm text-slate-900 cursor-pointer list-none flex justify-between items-center">
+        Bagaimana jika saya ganti HP atau laptop?
+        <span class="text-teal-700 font-bold group-open:rotate-45 transition">+</span>
+      </summary>
+      <p class="text-xs sm:text-sm text-slate-600 mt-2.5">Cukup lakukan <strong>Export Backup JSON</strong> di menu Pengaturan pada perangkat lama, lalu <strong>Import / Restore JSON</strong> di perangkat baru.</p>
+    </details>
+    <details class="bg-white rounded-2xl border border-slate-200 p-4 group">
+      <summary class="font-semibold text-sm text-slate-900 cursor-pointer list-none flex justify-between items-center">
+        Apakah bisa cetak struk ke printer Bluetooth 58mm?
+        <span class="text-teal-700 font-bold group-open:rotate-45 transition">+</span>
+      </summary>
+      <p class="text-xs sm:text-sm text-slate-600 mt-2.5">Ya, setiap tagihan memiliki tombol <strong>🖨️ 58mm</strong> yang otomatis memformat kuitansi pas untuk kertas thermal 58mm.</p>
+    </details>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-8 text-center text-xs text-slate-500">
+    <p class="font-semibold text-slate-700">KosKas Offline — Buku Kas & Tagihan Kos-Kosan</p>
+    <p class="mt-1">Bantuan & Aktivasi: WhatsApp <a href="https://wa.me/6282225526881" target="_blank" rel="noopener" class="text-teal-700 font-semibold hover:underline">082225526881</a></p>
+  </footer>
+
+  <script>
+    function copyRek() {
+      const rek = document.getElementById('rek-number').textContent.trim();
+      const ta = document.createElement('textarea');
+      ta.value = rek;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        document.getElementById('copy-rek-msg').classList.remove('hidden');
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+
+    const TRIAL_KEY = 'koskas_landing_trial_end';
+
+    function formatTanggalID(dateObj) {
+      return dateObj.toLocaleDateString('id-ID', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+      });
+    }
+
+    function renderTrialStatus() {
+      const savedEnd = localStorage.getItem(TRIAL_KEY);
+      const box = document.getElementById('trial-status-box');
+      const btnStart = document.getElementById('btn-start-trial');
+      const btnOpen = document.getElementById('btn-open-app');
+      if (!savedEnd || !box) return;
+
+      const endMs = Number(savedEnd);
+      const nowMs = Date.now();
+      const diffMs = endMs - nowMs;
+      const daysLeft = Math.ceil(diffMs / 86400000);
+      const endDate = new Date(endMs);
+
+      box.classList.remove('hidden');
+      if (diffMs > 0) {
+        box.className = 'max-w-md mx-auto rounded-2xl border border-emerald-200 bg-emerald-50 text-emerald-900 p-4 text-sm font-medium';
+        box.innerHTML = `✅ <strong>Masa Trial Aktif!</strong><br><span class="text-xs">Sisa <strong>${daysLeft} hari</strong> lagi (berakhir pada ${formatTanggalID(endDate)}).</span>`;
+        btnStart.classList.add('hidden');
+        btnOpen.classList.remove('hidden');
+      } else {
+        box.className = 'max-w-md mx-auto rounded-2xl border border-rose-200 bg-rose-50 text-rose-900 p-4 text-sm font-medium';
+        box.innerHTML = `⚠️ <strong>Masa Trial 7 Hari Telah Berakhir</strong><br><span class="text-xs">Silakan lakukan aktivasi penuh <strong>Rp 99.000</strong> ke Rek BNI <strong>0605483220</strong> a.n Adip Dwiwibowo dan konfirmasi ke WA <strong>082225526881</strong>.</span>`;
+        btnStart.classList.add('hidden');
+        btnOpen.classList.add('hidden');
+      }
+    }
+
+    function startTrial() {
+      if (!localStorage.getItem(TRIAL_KEY)) {
+        const endMs = Date.now() + (7 * 24 * 60 * 60 * 1000);
+        localStorage.setItem(TRIAL_KEY, String(endMs));
+      }
+      renderTrialStatus();
+    }
+
+    renderTrialStatus();
+  </script>
+</body>
+</html>
